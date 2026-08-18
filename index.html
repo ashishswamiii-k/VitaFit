@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VitaFit — Next-Gen Health & Fitness Platform</title>
+    <meta name="description" content="VitaFit is your intelligent health, nutrition, and workout tracking platform powered by AI recommendations and interactive analytics." />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app" class="app-container">
+      <!-- Sidebar Navigation -->
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-icon">
+            <i data-lucide="activity"></i>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Vita<span class="highlight">Fit</span></span>
+            <span class="brand-tag">AI HEALTH PRO</span>
+          </div>
+        </div>
+
+        <nav class="nav-menu">
+          <button class="nav-item active" data-tab="dashboard">
+            <i data-lucide="layout-dashboard"></i>
+            <span>Dashboard</span>
+          </button>
+          <button class="nav-item" data-tab="workouts">
+            <i data-lucide="dumbell"></i>
+            <span>Workouts</span>
+          </button>
+          <button class="nav-item" data-tab="nutrition">
+            <i data-lucide="utensils"></i>
+            <span>Nutrition & Water</span>
+          </button>
+          <button class="nav-item" data-tab="ai-coach">
+            <i data-lucide="sparkles"></i>
+            <span>VitaAI Coach</span>
+            <span class="badge pulse">AI</span>
+          </button>
+          <button class="nav-item" data-tab="analytics">
+            <i data-lucide="line-chart"></i>
+            <span>Analytics</span>
+          </button>
+          <button class="nav-item" data-tab="calculator">
+            <i data-lucide="calculator"></i>
+            <span>Health Calc</span>
+          </button>
+          <button class="nav-item" data-tab="habits">
+            <i data-lucide="award"></i>
+            <span>Habits & Badges</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-user">
+          <div class="avatar">AS</div>
+          <div class="user-info">
+            <span class="user-name">Ashish Swami</span>
+            <span class="user-goal">Goal: Muscle Build</span>
+          </div>
+          <button class="btn-icon" id="theme-toggle" title="Toggle Theme">
+            <i data-lucide="moon"></i>
+          </button>
+        </div>
+      </aside>
+
+      <!-- Main Content Area -->
+      <main class="main-content">
+        <!-- Top Banner Header -->
+        <header class="top-header">
+          <div class="header-left">
+            <h1 id="page-title">Dashboard</h1>
+            <p id="page-subtitle" class="text-subtitle">Welcome back, Ashish! Here is your daily fitness summary.</p>
+          </div>
+          <div class="header-actions">
+            <button class="btn btn-outline" id="btn-quick-water">
+              <i data-lucide="droplet"></i> +250ml Water
+            </button>
+            <button class="btn btn-primary" id="btn-open-log-workout">
+              <i data-lucide="plus"></i> Log Workout
+            </button>
+          </div>
+        </header>
+
+        <!-- Dynamic View Container -->
+        <div id="view-container" class="view-container">
+
+          <!-- TAB 1: DASHBOARD -->
+          <section id="tab-dashboard" class="tab-page active">
+            <!-- Summary Metric Cards -->
+            <div class="metrics-grid">
+              <div class="metric-card cyan">
+                <div class="metric-header">
+                  <span class="metric-title">Calories Burned</span>
+                  <div class="metric-icon-bg"><i data-lucide="flame"></i></div>
+                </div>
+                <div class="metric-body">
+                  <span class="metric-value" id="val-calories">1,840</span>
+                  <span class="metric-unit">/ 2,400 kcal</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill cyan" style="width: 76%;"></div>
+                </div>
+              </div>
+
+              <div class="metric-card emerald">
+                <div class="metric-header">
+                  <span class="metric-title">Active Time</span>
+                  <div class="metric-icon-bg"><i data-lucide="timer"></i></div>
+                </div>
+                <div class="metric-body">
+                  <span class="metric-value" id="val-active-time">52</span>
+                  <span class="metric-unit">/ 60 mins</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill emerald" style="width: 86%;"></div>
+                </div>
+              </div>
+
+              <div class="metric-card blue">
+                <div class="metric-header">
+                  <span class="metric-title">Water Hydration</span>
+                  <div class="metric-icon-bg"><i data-lucide="droplets"></i></div>
+                </div>
+                <div class="metric-body">
+                  <span class="metric-value" id="val-water">2.25</span>
+                  <span class="metric-unit">/ 3.0 Liters</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill blue" style="width: 75%;"></div>
+                </div>
+              </div>
+
+              <div class="metric-card purple">
+                <div class="metric-header">
+                  <span class="metric-title">AI Fitness Score</span>
+                  <div class="metric-icon-bg"><i data-lucide="zap"></i></div>
+                </div>
+                <div class="metric-body">
+                  <span class="metric-value" id="val-ai-score">94</span>
+                  <span class="metric-unit">/ 100 Opt</span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill purple" style="width: 94%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Rings & Quick Overview Grid -->
+            <div class="dashboard-grid">
+              <!-- Circular Progress Rings -->
+              <div class="card glass-card rings-card">
+                <h3>Daily Activity Rings</h3>
+                <div class="rings-wrapper">
+                  <svg class="activity-rings" viewBox="0 0 200 200">
+                    <!-- Outer Ring: Calorie -->
+                    <circle cx="100" cy="100" r="85" class="ring-bg stroke-cyan" />
+                    <circle cx="100" cy="100" r="85" class="ring-fill stroke-cyan" id="ring-calories" stroke-dasharray="534" stroke-dashoffset="128" />
+
+                    <!-- Middle Ring: Workout -->
+                    <circle cx="100" cy="100" r="65" class="ring-bg stroke-emerald" />
+                    <circle cx="100" cy="100" r="65" class="ring-fill stroke-emerald" id="ring-workout" stroke-dasharray="408" stroke-dashoffset="60" />
+
+                    <!-- Inner Ring: Water -->
+                    <circle cx="100" cy="100" r="45" class="ring-bg stroke-blue" />
+                    <circle cx="100" cy="100" r="45" class="ring-fill stroke-blue" id="ring-water" stroke-dasharray="282" stroke-dashoffset="70" />
+                  </svg>
+                  <div class="rings-center-info">
+                    <span class="rings-score">94%</span>
+                    <span class="rings-label">Daily Goal</span>
+                  </div>
+                </div>
+                <div class="rings-legend">
+                  <div class="legend-item"><span class="dot cyan"></span> Calorie Burn</div>
+                  <div class="legend-item"><span class="dot emerald"></span> Active Duration</div>
+                  <div class="legend-item"><span class="dot blue"></span> Water Intake</div>
+                </div>
+              </div>
+
+              <!-- Quick Logged Activity List -->
+              <div class="card glass-card">
+                <div class="card-header-row">
+                  <h3>Today's Activities</h3>
+                  <button class="btn-text" id="btn-add-activity-modal"><i data-lucide="plus-circle"></i> Add Log</button>
+                </div>
+                <div class="activity-list" id="activity-list">
+                  <!-- Dynamically Rendered -->
+                </div>
+              </div>
+            </div>
+
+            <!-- AI Insight Banner -->
+            <div class="card glass-card banner-ai">
+              <div class="ai-banner-icon">
+                <i data-lucide="sparkles"></i>
+              </div>
+              <div class="ai-banner-content">
+                <h4>VitaAI Recommendation for Today</h4>
+                <p id="ai-daily-tip">You're 750ml away from your water target and 350 kcal below target burn! A 25-minute evening HIIT session will hit your peak recovery window.</p>
+              </div>
+              <button class="btn btn-outline" id="btn-ask-ai-quick">Ask AI Coach</button>
+            </div>
+          </section>
+
+          <!-- TAB 2: WORKOUTS -->
+          <section id="tab-workouts" class="tab-page">
+            <div class="workouts-header">
+              <div class="filters">
+                <button class="filter-btn active" data-filter="all">All Exercises</button>
+                <button class="filter-btn" data-filter="Strength">Strength</button>
+                <button class="filter-btn" data-filter="Cardio">Cardio</button>
+                <button class="filter-btn" data-filter="HIIT">HIIT</button>
+                <button class="filter-btn" data-filter="Flexibility">Flexibility</button>
+              </div>
+              <div class="search-box">
+                <i data-lucide="search"></i>
+                <input type="text" id="search-exercise" placeholder="Search exercises..." />
+              </div>
+            </div>
+
+            <div class="workouts-grid">
+              <!-- Workout Timer Sidebar -->
+              <div class="card glass-card timer-card">
+                <h3>Workout Rest & Duration Timer</h3>
+                <div class="timer-display" id="timer-display">00:00</div>
+                <div class="timer-controls">
+                  <button class="btn btn-emerald" id="btn-timer-start"><i data-lucide="play"></i> Start</button>
+                  <button class="btn btn-warning" id="btn-timer-pause"><i data-lucide="pause"></i> Pause</button>
+                  <button class="btn btn-outline" id="btn-timer-reset"><i data-lucide="rotate-ccw"></i> Reset</button>
+                </div>
+                <div class="quick-rest-btns">
+                  <span class="label">Quick Rest:</span>
+                  <button class="chip" data-seconds="30">30s</button>
+                  <button class="chip" data-seconds="60">60s</button>
+                  <button class="chip" data-seconds="90">90s</button>
+                </div>
+              </div>
+
+              <!-- Exercise Cards List -->
+              <div class="exercises-container" id="exercises-container">
+                <!-- Dynamically populated -->
+              </div>
+            </div>
+          </section>
+
+          <!-- TAB 3: NUTRITION & WATER -->
+          <section id="tab-nutrition" class="tab-page">
+            <div class="nutrition-grid">
+              <!-- Macro Cards -->
+              <div class="macro-cards">
+                <div class="macro-card">
+                  <span class="macro-label">Protein Target</span>
+                  <span class="macro-val" id="macro-protein">145g / 180g</span>
+                  <div class="progress-bar-bg"><div class="progress-bar-fill emerald" style="width: 80%;"></div></div>
+                </div>
+                <div class="macro-card">
+                  <span class="macro-label">Carbohydrates</span>
+                  <span class="macro-val" id="macro-carbs">210g / 250g</span>
+                  <div class="progress-bar-bg"><div class="progress-bar-fill cyan" style="width: 84%;"></div></div>
+                </div>
+                <div class="macro-card">
+                  <span class="macro-label">Healthy Fats</span>
+                  <span class="macro-val" id="macro-fats">55g / 65g</span>
+                  <div class="progress-bar-bg"><div class="progress-bar-fill purple" style="width: 84%;"></div></div>
+                </div>
+              </div>
+
+              <!-- Water Tracker Card -->
+              <div class="card glass-card water-tracker-card">
+                <div class="water-header">
+                  <div>
+                    <h3>Hydration Tracker</h3>
+                    <p class="text-subtitle">Stay hydrated for optimal metabolism and muscle recovery.</p>
+                  </div>
+                  <div class="water-badge"><i data-lucide="droplet"></i> <span id="water-current-liters">2.25L</span></div>
+                </div>
+                <div class="water-quick-buttons">
+                  <button class="btn btn-water" data-ml="250">+250 ml Glass</button>
+                  <button class="btn btn-water" data-ml="500">+500 ml Bottle</button>
+                  <button class="btn btn-water" data-ml="1000">+1000 ml Hydrate</button>
+                  <button class="btn btn-outline" id="btn-reset-water">Reset</button>
+                </div>
+              </div>
+
+              <!-- Meal Logging Table -->
+              <div class="card glass-card meal-log-card">
+                <div class="card-header-row">
+                  <h3>Today's Food Journal</h3>
+                  <button class="btn btn-primary" id="btn-open-meal-modal"><i data-lucide="plus"></i> Add Food Item</button>
+                </div>
+                <div class="meal-list" id="meal-list">
+                  <!-- Dynamically populated -->
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- TAB 4: VitaAI COACH -->
+          <section id="tab-ai-coach" class="tab-page">
+            <div class="ai-chat-container card glass-card">
+              <div class="ai-chat-header">
+                <div class="ai-avatar">
+                  <i data-lucide="sparkles"></i>
+                </div>
+                <div>
+                  <h3>VitaAI Personal Fitness & Diet Coach</h3>
+                  <p class="text-subtitle">Ask questions about workouts, calorie plans, supplement guides, or custom routines.</p>
+                </div>
+              </div>
+
+              <div class="ai-chat-messages" id="ai-chat-messages">
+                <div class="chat-msg ai">
+                  <div class="msg-bubble">
+                    Hello Ashish! 👋 I am your VitaAI coach. How can I help you optimize your fitness, nutrition, or workout plan today?
+                  </div>
+                </div>
+              </div>
+
+              <div class="ai-quick-prompts">
+                <button class="prompt-chip" data-prompt="Generate a 3-day Hypertrophy Workout Plan for me.">💪 3-Day Hypertrophy Plan</button>
+                <button class="prompt-chip" data-prompt="What should I eat for optimal post-workout recovery?">🥗 Post-Workout Diet</button>
+                <button class="prompt-chip" data-prompt="Calculate my ideal daily protein intake for muscle building.">🥩 Calculate Protein Target</button>
+              </div>
+
+              <form id="ai-chat-form" class="ai-chat-input-row">
+                <input type="text" id="ai-input-text" placeholder="Ask VitaAI coach anything..." required />
+                <button type="submit" class="btn btn-primary"><i data-lucide="send"></i> Send</button>
+              </form>
+            </div>
+          </section>
+
+          <!-- TAB 5: ANALYTICS -->
+          <section id="tab-analytics" class="tab-page">
+            <div class="charts-grid">
+              <div class="card glass-card chart-card">
+                <h3>Weekly Workout Minutes</h3>
+                <div class="chart-wrapper">
+                  <canvas id="chart-workout-minutes"></canvas>
+                </div>
+              </div>
+
+              <div class="card glass-card chart-card">
+                <h3>Calorie Burn vs Intake Trend</h3>
+                <div class="chart-wrapper">
+                  <canvas id="chart-calories-trend"></canvas>
+                </div>
+              </div>
+
+              <div class="card glass-card chart-card">
+                <h3>Body Weight & Progress Trend</h3>
+                <div class="chart-wrapper">
+                  <canvas id="chart-weight-trend"></canvas>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- TAB 6: HEALTH CALCULATOR -->
+          <section id="tab-calculator" class="tab-page">
+            <div class="calc-grid">
+              <div class="card glass-card calc-form-card">
+                <h3>BMI & BMR Health Calculator</h3>
+                <form id="health-calc-form">
+                  <div class="form-group">
+                    <label>Age (years)</label>
+                    <input type="number" id="calc-age" value="24" required />
+                  </div>
+                  <div class="form-group">
+                    <label>Gender</label>
+                    <select id="calc-gender">
+                      <option value="male">Male</option>
+                      <option value="female">Female</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label>Height (cm)</label>
+                    <input type="number" id="calc-height" value="178" required />
+                  </div>
+                  <div class="form-group">
+                    <label>Weight (kg)</label>
+                    <input type="number" id="calc-weight" value="74" required />
+                  </div>
+                  <div class="form-group">
+                    <label>Activity Level</label>
+                    <select id="calc-activity">
+                      <option value="1.2">Sedentary (Little or no exercise)</option>
+                      <option value="1.375">Lightly Active (1-3 days/wk)</option>
+                      <option value="1.55" selected>Moderately Active (3-5 days/wk)</option>
+                      <option value="1.725">Very Active (6-7 days/wk)</option>
+                    </select>
+                  </div>
+                  <button type="submit" class="btn btn-primary full-width">Calculate Now</button>
+                </form>
+              </div>
+
+              <div class="card glass-card calc-result-card">
+                <h3>Your Health Metrics</h3>
+                <div class="calc-results" id="calc-results">
+                  <div class="result-box">
+                    <span class="res-label">Body Mass Index (BMI)</span>
+                    <span class="res-val" id="res-bmi">23.4</span>
+                    <span class="res-status green" id="res-bmi-status">Normal Weight</span>
+                  </div>
+                  <div class="result-box">
+                    <span class="res-label">Basal Metabolic Rate (BMR)</span>
+                    <span class="res-val" id="res-bmr">1,745 kcal</span>
+                  </div>
+                  <div class="result-box">
+                    <span class="res-label">Total Daily Energy Expenditure (TDEE)</span>
+                    <span class="res-val" id="res-tdee">2,704 kcal</span>
+                  </div>
+                  <div class="macro-breakdown-box">
+                    <h4>Recommended Daily Target:</h4>
+                    <ul class="macro-list">
+                      <li><strong>Protein:</strong> <span id="rec-protein">148g</span> (22%)</li>
+                      <li><strong>Carbs:</strong> <span id="rec-carbs">338g</span> (50%)</li>
+                      <li><strong>Fats:</strong> <span id="rec-fats">84g</span> (28%)</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- TAB 7: HABITS & BADGES -->
+          <section id="tab-habits" class="tab-page">
+            <div class="habits-grid">
+              <!-- Habit Checklist -->
+              <div class="card glass-card">
+                <h3>Daily Health Habits</h3>
+                <div class="habits-list" id="habits-list">
+                  <!-- Dynamically populated -->
+                </div>
+              </div>
+
+              <!-- Achievement Badges -->
+              <div class="card glass-card">
+                <h3>Unlocked Badges & Achievements</h3>
+                <div class="badges-grid" id="badges-grid">
+                  <!-- Dynamically populated -->
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </main>
+    </div>
+
+    <!-- Modal: Log Workout -->
+    <div class="modal-overlay" id="modal-log-workout">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h3>Log New Workout</h3>
+          <button class="modal-close" data-close="modal-log-workout">&times;</button>
+        </div>
+        <form id="form-log-workout">
+          <div class="form-group">
+            <label>Workout Title</label>
+            <input type="text" id="w-title" placeholder="e.g. Upper Body Hypertrophy" required />
+          </div>
+          <div class="form-group">
+            <label>Category</label>
+            <select id="w-category">
+              <option value="Strength">Strength Training</option>
+              <option value="Cardio">Cardio / Running</option>
+              <option value="HIIT">HIIT Workout</option>
+              <option value="Flexibility">Yoga / Stretch</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Duration (mins)</label>
+              <input type="number" id="w-duration" placeholder="45" required />
+            </div>
+            <div class="form-group">
+              <label>Calories Burned (kcal)</label>
+              <input type="number" id="w-calories" placeholder="380" required />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Save Workout</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Modal: Add Food Meal -->
+    <div class="modal-overlay" id="modal-log-meal">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h3>Add Food to Journal</h3>
+          <button class="modal-close" data-close="modal-log-meal">&times;</button>
+        </div>
+        <form id="form-log-meal">
+          <div class="form-group">
+            <label>Meal Type</label>
+            <select id="m-type">
+              <option value="Breakfast">Breakfast</option>
+              <option value="Lunch">Lunch</option>
+              <option value="Dinner">Dinner</option>
+              <option value="Snack">Snack</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Food Item Name</label>
+            <input type="text" id="m-name" placeholder="e.g. Grilled Chicken Breast & Brown Rice" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Calories (kcal)</label>
+              <input type="number" id="m-calories" placeholder="450" required />
+            </div>
+            <div class="form-group">
+              <label>Protein (g)</label>
+              <input type="number" id="m-protein" placeholder="42" required />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Add to Journal</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
