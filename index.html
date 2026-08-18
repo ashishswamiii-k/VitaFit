@@ -3,528 +3,774 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VitaFit — Next-Gen Health & Fitness Platform</title>
-    <meta name="description" content="VitaFit is your intelligent health, nutrition, and workout tracking platform powered by AI recommendations and interactive analytics." />
-    <!-- Fonts -->
+    <title>VitaFit — Traditional Kadha. Modern Convenience.</title>
+    <meta name="description" content="VitaFit is a student-founded Indian wellness startup modernizing traditional Kadha with a convenient ready-to-brew herbal pouch. In Every Sip!" />
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <div id="app" class="app-container">
-      <!-- Sidebar Navigation -->
-      <aside class="sidebar">
-        <div class="brand">
-          <div class="brand-icon">
-            <i data-lucide="activity"></i>
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+      <span>🌿 Established 2023 • Student-Built Indian Wellness Venture • Presenting at Eureka! 2026 by E-Cell IIT Bombay</span>
+    </div>
+
+    <!-- Sticky Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="brand-logo">
+          <div class="logo-leaf">🌿</div>
+          <div class="logo-text-group">
+            <span class="logo-title">Vita<span class="gold-accent">Fit</span></span>
+            <span class="logo-tagline">IN EVERY SIP!</span>
           </div>
-          <div class="brand-text">
-            <span class="brand-name">Vita<span class="highlight">Fit</span></span>
-            <span class="brand-tag">AI HEALTH PRO</span>
-          </div>
+        </a>
+
+        <div class="nav-links" id="nav-links">
+          <a href="#hero" class="nav-link active">Home</a>
+          <a href="#problem" class="nav-link">The Story</a>
+          <a href="#how-it-works" class="nav-link">How It Works</a>
+          <a href="#ingredients" class="nav-link">Ingredients</a>
+          <a href="#why-vitafit" class="nav-link">Why VitaFit</a>
+          <a href="#roadmap" class="nav-link">Roadmap</a>
+          <a href="#contact" class="nav-link">Contact</a>
         </div>
 
-        <nav class="nav-menu">
-          <button class="nav-item active" data-tab="dashboard">
-            <i data-lucide="layout-dashboard"></i>
-            <span>Dashboard</span>
-          </button>
-          <button class="nav-item" data-tab="workouts">
-            <i data-lucide="dumbell"></i>
-            <span>Workouts</span>
-          </button>
-          <button class="nav-item" data-tab="nutrition">
-            <i data-lucide="utensils"></i>
-            <span>Nutrition & Water</span>
-          </button>
-          <button class="nav-item" data-tab="ai-coach">
-            <i data-lucide="sparkles"></i>
-            <span>VitaAI Coach</span>
-            <span class="badge pulse">AI</span>
-          </button>
-          <button class="nav-item" data-tab="analytics">
-            <i data-lucide="line-chart"></i>
-            <span>Analytics</span>
-          </button>
-          <button class="nav-item" data-tab="calculator">
-            <i data-lucide="calculator"></i>
-            <span>Health Calc</span>
-          </button>
-          <button class="nav-item" data-tab="habits">
-            <i data-lucide="award"></i>
-            <span>Habits & Badges</span>
-          </button>
-        </nav>
-
-        <div class="sidebar-user">
-          <div class="avatar">AS</div>
-          <div class="user-info">
-            <span class="user-name">Ashish Swami</span>
-            <span class="user-goal">Goal: Muscle Build</span>
-          </div>
-          <button class="btn-icon" id="theme-toggle" title="Toggle Theme">
-            <i data-lucide="moon"></i>
+        <div class="nav-actions">
+          <button class="btn btn-gold btn-sm" id="btn-try-nav">Try VitaFit</button>
+          <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
           </button>
         </div>
-      </aside>
+      </div>
+    </nav>
 
-      <!-- Main Content Area -->
-      <main class="main-content">
-        <!-- Top Banner Header -->
-        <header class="top-header">
-          <div class="header-left">
-            <h1 id="page-title">Dashboard</h1>
-            <p id="page-subtitle" class="text-subtitle">Welcome back, Ashish! Here is your daily fitness summary.</p>
+    <!-- MAIN CONTENT -->
+    <main>
+
+      <!-- SECTION 1: HERO SECTION -->
+      <section id="hero" class="hero-section">
+        <div class="hero-bg-texture"></div>
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="badge-dot"></span> Student-Built • Made for Modern Wellness
+            </div>
+            <h1 class="hero-title">
+              Traditional Kadha.<br />
+              <span class="highlight-serif">Modern Convenience.</span>
+            </h1>
+            <p class="hero-subtext">
+              A ready-to-brew herbal Kadha pouch inspired by traditional Indian wellness rituals — made simple for today's fast-paced lifestyle.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#solution" class="btn btn-primary btn-lg">Explore VitaFit</a>
+              <a href="#how-it-works" class="btn btn-outline-light btn-lg">How It Works</a>
+            </div>
+            <div class="hero-meta-row">
+              <div class="meta-item">
+                <span class="meta-icon">☕</span>
+                <span class="meta-text">Ready in 2–3 Mins</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-icon">🍃</span>
+                <span class="meta-text">8 Authentic Indian Herbs</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-icon">🎒</span>
+                <span class="meta-text">Pocket-Friendly Pouches</span>
+              </div>
+            </div>
           </div>
-          <div class="header-actions">
-            <button class="btn btn-outline" id="btn-quick-water">
-              <i data-lucide="droplet"></i> +250ml Water
-            </button>
-            <button class="btn btn-primary" id="btn-open-log-workout">
-              <i data-lucide="plus"></i> Log Workout
-            </button>
-          </div>
-        </header>
 
-        <!-- Dynamic View Container -->
-        <div id="view-container" class="view-container">
-
-          <!-- TAB 1: DASHBOARD -->
-          <section id="tab-dashboard" class="tab-page active">
-            <!-- Summary Metric Cards -->
-            <div class="metrics-grid">
-              <div class="metric-card cyan">
-                <div class="metric-header">
-                  <span class="metric-title">Calories Burned</span>
-                  <div class="metric-icon-bg"><i data-lucide="flame"></i></div>
-                </div>
-                <div class="metric-body">
-                  <span class="metric-value" id="val-calories">1,840</span>
-                  <span class="metric-unit">/ 2,400 kcal</span>
-                </div>
-                <div class="progress-bar-bg">
-                  <div class="progress-bar-fill cyan" style="width: 76%;"></div>
-                </div>
-              </div>
-
-              <div class="metric-card emerald">
-                <div class="metric-header">
-                  <span class="metric-title">Active Time</span>
-                  <div class="metric-icon-bg"><i data-lucide="timer"></i></div>
-                </div>
-                <div class="metric-body">
-                  <span class="metric-value" id="val-active-time">52</span>
-                  <span class="metric-unit">/ 60 mins</span>
-                </div>
-                <div class="progress-bar-bg">
-                  <div class="progress-bar-fill emerald" style="width: 86%;"></div>
-                </div>
-              </div>
-
-              <div class="metric-card blue">
-                <div class="metric-header">
-                  <span class="metric-title">Water Hydration</span>
-                  <div class="metric-icon-bg"><i data-lucide="droplets"></i></div>
-                </div>
-                <div class="metric-body">
-                  <span class="metric-value" id="val-water">2.25</span>
-                  <span class="metric-unit">/ 3.0 Liters</span>
-                </div>
-                <div class="progress-bar-bg">
-                  <div class="progress-bar-fill blue" style="width: 75%;"></div>
-                </div>
-              </div>
-
-              <div class="metric-card purple">
-                <div class="metric-header">
-                  <span class="metric-title">AI Fitness Score</span>
-                  <div class="metric-icon-bg"><i data-lucide="zap"></i></div>
-                </div>
-                <div class="metric-body">
-                  <span class="metric-value" id="val-ai-score">94</span>
-                  <span class="metric-unit">/ 100 Opt</span>
-                </div>
-                <div class="progress-bar-bg">
-                  <div class="progress-bar-fill purple" style="width: 94%;"></div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Rings & Quick Overview Grid -->
-            <div class="dashboard-grid">
-              <!-- Circular Progress Rings -->
-              <div class="card glass-card rings-card">
-                <h3>Daily Activity Rings</h3>
-                <div class="rings-wrapper">
-                  <svg class="activity-rings" viewBox="0 0 200 200">
-                    <!-- Outer Ring: Calorie -->
-                    <circle cx="100" cy="100" r="85" class="ring-bg stroke-cyan" />
-                    <circle cx="100" cy="100" r="85" class="ring-fill stroke-cyan" id="ring-calories" stroke-dasharray="534" stroke-dashoffset="128" />
-
-                    <!-- Middle Ring: Workout -->
-                    <circle cx="100" cy="100" r="65" class="ring-bg stroke-emerald" />
-                    <circle cx="100" cy="100" r="65" class="ring-fill stroke-emerald" id="ring-workout" stroke-dasharray="408" stroke-dashoffset="60" />
-
-                    <!-- Inner Ring: Water -->
-                    <circle cx="100" cy="100" r="45" class="ring-bg stroke-blue" />
-                    <circle cx="100" cy="100" r="45" class="ring-fill stroke-blue" id="ring-water" stroke-dasharray="282" stroke-dashoffset="70" />
-                  </svg>
-                  <div class="rings-center-info">
-                    <span class="rings-score">94%</span>
-                    <span class="rings-label">Daily Goal</span>
-                  </div>
-                </div>
-                <div class="rings-legend">
-                  <div class="legend-item"><span class="dot cyan"></span> Calorie Burn</div>
-                  <div class="legend-item"><span class="dot emerald"></span> Active Duration</div>
-                  <div class="legend-item"><span class="dot blue"></span> Water Intake</div>
-                </div>
-              </div>
-
-              <!-- Quick Logged Activity List -->
-              <div class="card glass-card">
-                <div class="card-header-row">
-                  <h3>Today's Activities</h3>
-                  <button class="btn-text" id="btn-add-activity-modal"><i data-lucide="plus-circle"></i> Add Log</button>
-                </div>
-                <div class="activity-list" id="activity-list">
-                  <!-- Dynamically Rendered -->
-                </div>
-              </div>
-            </div>
-
-            <!-- AI Insight Banner -->
-            <div class="card glass-card banner-ai">
-              <div class="ai-banner-icon">
-                <i data-lucide="sparkles"></i>
-              </div>
-              <div class="ai-banner-content">
-                <h4>VitaAI Recommendation for Today</h4>
-                <p id="ai-daily-tip">You're 750ml away from your water target and 350 kcal below target burn! A 25-minute evening HIIT session will hit your peak recovery window.</p>
-              </div>
-              <button class="btn btn-outline" id="btn-ask-ai-quick">Ask AI Coach</button>
-            </div>
-          </section>
-
-          <!-- TAB 2: WORKOUTS -->
-          <section id="tab-workouts" class="tab-page">
-            <div class="workouts-header">
-              <div class="filters">
-                <button class="filter-btn active" data-filter="all">All Exercises</button>
-                <button class="filter-btn" data-filter="Strength">Strength</button>
-                <button class="filter-btn" data-filter="Cardio">Cardio</button>
-                <button class="filter-btn" data-filter="HIIT">HIIT</button>
-                <button class="filter-btn" data-filter="Flexibility">Flexibility</button>
-              </div>
-              <div class="search-box">
-                <i data-lucide="search"></i>
-                <input type="text" id="search-exercise" placeholder="Search exercises..." />
-              </div>
-            </div>
-
-            <div class="workouts-grid">
-              <!-- Workout Timer Sidebar -->
-              <div class="card glass-card timer-card">
-                <h3>Workout Rest & Duration Timer</h3>
-                <div class="timer-display" id="timer-display">00:00</div>
-                <div class="timer-controls">
-                  <button class="btn btn-emerald" id="btn-timer-start"><i data-lucide="play"></i> Start</button>
-                  <button class="btn btn-warning" id="btn-timer-pause"><i data-lucide="pause"></i> Pause</button>
-                  <button class="btn btn-outline" id="btn-timer-reset"><i data-lucide="rotate-ccw"></i> Reset</button>
-                </div>
-                <div class="quick-rest-btns">
-                  <span class="label">Quick Rest:</span>
-                  <button class="chip" data-seconds="30">30s</button>
-                  <button class="chip" data-seconds="60">60s</button>
-                  <button class="chip" data-seconds="90">90s</button>
-                </div>
-              </div>
-
-              <!-- Exercise Cards List -->
-              <div class="exercises-container" id="exercises-container">
-                <!-- Dynamically populated -->
-              </div>
-            </div>
-          </section>
-
-          <!-- TAB 3: NUTRITION & WATER -->
-          <section id="tab-nutrition" class="tab-page">
-            <div class="nutrition-grid">
-              <!-- Macro Cards -->
-              <div class="macro-cards">
-                <div class="macro-card">
-                  <span class="macro-label">Protein Target</span>
-                  <span class="macro-val" id="macro-protein">145g / 180g</span>
-                  <div class="progress-bar-bg"><div class="progress-bar-fill emerald" style="width: 80%;"></div></div>
-                </div>
-                <div class="macro-card">
-                  <span class="macro-label">Carbohydrates</span>
-                  <span class="macro-val" id="macro-carbs">210g / 250g</span>
-                  <div class="progress-bar-bg"><div class="progress-bar-fill cyan" style="width: 84%;"></div></div>
-                </div>
-                <div class="macro-card">
-                  <span class="macro-label">Healthy Fats</span>
-                  <span class="macro-val" id="macro-fats">55g / 65g</span>
-                  <div class="progress-bar-bg"><div class="progress-bar-fill purple" style="width: 84%;"></div></div>
-                </div>
-              </div>
-
-              <!-- Water Tracker Card -->
-              <div class="card glass-card water-tracker-card">
-                <div class="water-header">
-                  <div>
-                    <h3>Hydration Tracker</h3>
-                    <p class="text-subtitle">Stay hydrated for optimal metabolism and muscle recovery.</p>
-                  </div>
-                  <div class="water-badge"><i data-lucide="droplet"></i> <span id="water-current-liters">2.25L</span></div>
-                </div>
-                <div class="water-quick-buttons">
-                  <button class="btn btn-water" data-ml="250">+250 ml Glass</button>
-                  <button class="btn btn-water" data-ml="500">+500 ml Bottle</button>
-                  <button class="btn btn-water" data-ml="1000">+1000 ml Hydrate</button>
-                  <button class="btn btn-outline" id="btn-reset-water">Reset</button>
-                </div>
-              </div>
-
-              <!-- Meal Logging Table -->
-              <div class="card glass-card meal-log-card">
-                <div class="card-header-row">
-                  <h3>Today's Food Journal</h3>
-                  <button class="btn btn-primary" id="btn-open-meal-modal"><i data-lucide="plus"></i> Add Food Item</button>
-                </div>
-                <div class="meal-list" id="meal-list">
-                  <!-- Dynamically populated -->
-                </div>
-              </div>
-            </div>
-          </section>
-
-          <!-- TAB 4: VitaAI COACH -->
-          <section id="tab-ai-coach" class="tab-page">
-            <div class="ai-chat-container card glass-card">
-              <div class="ai-chat-header">
-                <div class="ai-avatar">
-                  <i data-lucide="sparkles"></i>
-                </div>
+          <div class="hero-image-wrapper">
+            <div class="image-frame-gold">
+              <img src="/assets/vitafit_hero.jpg" alt="VitaFit Instant Herbal Kadha Pouch and Brewed Cup" class="hero-img" />
+              <div class="floating-card glass-card">
+                <span class="float-icon">✨</span>
                 <div>
-                  <h3>VitaAI Personal Fitness & Diet Coach</h3>
-                  <p class="text-subtitle">Ask questions about workouts, calorie plans, supplement guides, or custom routines.</p>
-                </div>
-              </div>
-
-              <div class="ai-chat-messages" id="ai-chat-messages">
-                <div class="chat-msg ai">
-                  <div class="msg-bubble">
-                    Hello Ashish! 👋 I am your VitaAI coach. How can I help you optimize your fitness, nutrition, or workout plan today?
-                  </div>
-                </div>
-              </div>
-
-              <div class="ai-quick-prompts">
-                <button class="prompt-chip" data-prompt="Generate a 3-day Hypertrophy Workout Plan for me.">💪 3-Day Hypertrophy Plan</button>
-                <button class="prompt-chip" data-prompt="What should I eat for optimal post-workout recovery?">🥗 Post-Workout Diet</button>
-                <button class="prompt-chip" data-prompt="Calculate my ideal daily protein intake for muscle building.">🥩 Calculate Protein Target</button>
-              </div>
-
-              <form id="ai-chat-form" class="ai-chat-input-row">
-                <input type="text" id="ai-input-text" placeholder="Ask VitaAI coach anything..." required />
-                <button type="submit" class="btn btn-primary"><i data-lucide="send"></i> Send</button>
-              </form>
-            </div>
-          </section>
-
-          <!-- TAB 5: ANALYTICS -->
-          <section id="tab-analytics" class="tab-page">
-            <div class="charts-grid">
-              <div class="card glass-card chart-card">
-                <h3>Weekly Workout Minutes</h3>
-                <div class="chart-wrapper">
-                  <canvas id="chart-workout-minutes"></canvas>
-                </div>
-              </div>
-
-              <div class="card glass-card chart-card">
-                <h3>Calorie Burn vs Intake Trend</h3>
-                <div class="chart-wrapper">
-                  <canvas id="chart-calories-trend"></canvas>
-                </div>
-              </div>
-
-              <div class="card glass-card chart-card">
-                <h3>Body Weight & Progress Trend</h3>
-                <div class="chart-wrapper">
-                  <canvas id="chart-weight-trend"></canvas>
+                  <span class="float-title">100% Traditional Recipe</span>
+                  <span class="float-sub">Zero Hassle • Zero Mess</span>
                 </div>
               </div>
             </div>
-          </section>
-
-          <!-- TAB 6: HEALTH CALCULATOR -->
-          <section id="tab-calculator" class="tab-page">
-            <div class="calc-grid">
-              <div class="card glass-card calc-form-card">
-                <h3>BMI & BMR Health Calculator</h3>
-                <form id="health-calc-form">
-                  <div class="form-group">
-                    <label>Age (years)</label>
-                    <input type="number" id="calc-age" value="24" required />
-                  </div>
-                  <div class="form-group">
-                    <label>Gender</label>
-                    <select id="calc-gender">
-                      <option value="male">Male</option>
-                      <option value="female">Female</option>
-                    </select>
-                  </div>
-                  <div class="form-group">
-                    <label>Height (cm)</label>
-                    <input type="number" id="calc-height" value="178" required />
-                  </div>
-                  <div class="form-group">
-                    <label>Weight (kg)</label>
-                    <input type="number" id="calc-weight" value="74" required />
-                  </div>
-                  <div class="form-group">
-                    <label>Activity Level</label>
-                    <select id="calc-activity">
-                      <option value="1.2">Sedentary (Little or no exercise)</option>
-                      <option value="1.375">Lightly Active (1-3 days/wk)</option>
-                      <option value="1.55" selected>Moderately Active (3-5 days/wk)</option>
-                      <option value="1.725">Very Active (6-7 days/wk)</option>
-                    </select>
-                  </div>
-                  <button type="submit" class="btn btn-primary full-width">Calculate Now</button>
-                </form>
-              </div>
-
-              <div class="card glass-card calc-result-card">
-                <h3>Your Health Metrics</h3>
-                <div class="calc-results" id="calc-results">
-                  <div class="result-box">
-                    <span class="res-label">Body Mass Index (BMI)</span>
-                    <span class="res-val" id="res-bmi">23.4</span>
-                    <span class="res-status green" id="res-bmi-status">Normal Weight</span>
-                  </div>
-                  <div class="result-box">
-                    <span class="res-label">Basal Metabolic Rate (BMR)</span>
-                    <span class="res-val" id="res-bmr">1,745 kcal</span>
-                  </div>
-                  <div class="result-box">
-                    <span class="res-label">Total Daily Energy Expenditure (TDEE)</span>
-                    <span class="res-val" id="res-tdee">2,704 kcal</span>
-                  </div>
-                  <div class="macro-breakdown-box">
-                    <h4>Recommended Daily Target:</h4>
-                    <ul class="macro-list">
-                      <li><strong>Protein:</strong> <span id="rec-protein">148g</span> (22%)</li>
-                      <li><strong>Carbs:</strong> <span id="rec-carbs">338g</span> (50%)</li>
-                      <li><strong>Fats:</strong> <span id="rec-fats">84g</span> (28%)</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          <!-- TAB 7: HABITS & BADGES -->
-          <section id="tab-habits" class="tab-page">
-            <div class="habits-grid">
-              <!-- Habit Checklist -->
-              <div class="card glass-card">
-                <h3>Daily Health Habits</h3>
-                <div class="habits-list" id="habits-list">
-                  <!-- Dynamically populated -->
-                </div>
-              </div>
-
-              <!-- Achievement Badges -->
-              <div class="card glass-card">
-                <h3>Unlocked Badges & Achievements</h3>
-                <div class="badges-grid" id="badges-grid">
-                  <!-- Dynamically populated -->
-                </div>
-              </div>
-            </div>
-          </section>
-
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
 
-    <!-- Modal: Log Workout -->
-    <div class="modal-overlay" id="modal-log-workout">
+      <!-- SECTION 2: THE PROBLEM -->
+      <section id="problem" class="section problem-section">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">THE TRADITIONAL DILEMMA</span>
+            <h2 class="section-title">Kadha is powerful in tradition. Preparing it isn't always convenient.</h2>
+            <p class="section-sub">
+              For generations, Indian households relied on homemade Kadha during seasonal changes. But busy routines make daily preparation difficult.
+            </p>
+          </div>
+
+          <div class="problem-grid">
+            <div class="problem-card">
+              <div class="card-icon-circle">🛒</div>
+              <h3>Multiple Ingredients</h3>
+              <p>Gathering 8+ fresh herbs and spices like black cardamom, ginger, and tulsi every single time.</p>
+            </div>
+            <div class="problem-card">
+              <div class="card-icon-circle">⚖️</div>
+              <h3>Measuring & Crushing</h3>
+              <p>Mortar-and-pestle grinding and balancing correct spice proportions manually.</p>
+            </div>
+            <div class="problem-card">
+              <div class="card-icon-circle">🫖</div>
+              <h3>Slow Boiling Time</h3>
+              <p>Boiling decoctions for 15–20 minutes on the stove, watching over the flame.</p>
+            </div>
+            <div class="problem-card">
+              <div class="card-icon-circle">🧽</div>
+              <h3>Kitchen Cleaning</h3>
+              <p>Straining thick spice residue and cleaning messy pots after every brew.</p>
+            </div>
+          </div>
+
+          <!-- Insight & Comparison Bar -->
+          <div class="insight-box glass-box">
+            <h3 class="insight-quote">“What if traditional Kadha could be as easy as brewing a tea?”</h3>
+            <div class="comparison-flow">
+              <div class="flow-side traditional">
+                <span class="flow-label">TRADITIONAL KADHA</span>
+                <div class="flow-steps">
+                  <span>Multiple Spices</span> ➔ <span>Grinding</span> ➔ <span>15m Boiling</span> ➔ <span>Straining & Clean Up</span>
+                </div>
+              </div>
+              <div class="flow-vs">VS</div>
+              <div class="flow-side vitafit">
+                <span class="flow-label gold">VITAFIT WAY</span>
+                <div class="flow-steps">
+                  <span>Ready Pouch</span> ➔ <span>Hot Water</span> ➔ <span>Dip 2–3 Mins</span> ➔ <span>Enjoy!</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: THE SOLUTION -->
+      <section id="solution" class="section solution-section">
+        <div class="container grid-2-col">
+          <div class="solution-img-col">
+            <div class="image-wrapper-rounded">
+              <img src="/assets/vitafit_brewing.jpg" alt="Dipping VitaFit Herbal Kadha Pouch" class="solution-img" />
+              <div class="badge-overlay">
+                <span class="badge-num">150 ml</span>
+                <span class="badge-txt">Hot Water Brew</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="solution-content">
+            <span class="section-tag">OUR INNOVATION</span>
+            <h2 class="section-title">Meet VitaFit Instant Herbal Kadha</h2>
+            <p class="section-sub">
+              VitaFit brings a traditional herbal preparation into a convenient ready-to-brew pouch — preserving the warmth and aroma of Indian heritage in a modern format.
+            </p>
+
+            <ul class="solution-checklist">
+              <li>
+                <span class="check-icon">✓</span>
+                <div>
+                  <strong>Ready-to-Brew Pouch</strong>
+                  <p>Pre-portioned herbal blend sealed for freshness in eco-friendly dip pouches.</p>
+                </div>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <div>
+                  <strong>Convenient Preparation</strong>
+                  <p>No boiling pots or straining required. Brew right inside your favorite mug.</p>
+                </div>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <div>
+                  <strong>Traditional Indian Ingredients</strong>
+                  <p>Formulated using time-honored herbs and spices inspired by authentic recipes.</p>
+                </div>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <div>
+                  <strong>Designed for Modern Routines</strong>
+                  <p>Easily fits into student backpacks, office bags, or travel pouches.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: HOW IT WORKS -->
+      <section id="how-it-works" class="section how-it-works-section bg-cream">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">THREE SIMPLE STEPS</span>
+            <h2 class="section-title">How to Brew Your VitaFit Kadha</h2>
+            <p class="section-sub">Experience the authentic ritual in under 3 minutes, anywhere you go.</p>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card">
+              <div class="step-badge">01</div>
+              <div class="step-illustration">🔥</div>
+              <h3>Boil</h3>
+              <p>Boil approximately <strong>150 ml of water</strong> until steaming hot.</p>
+            </div>
+
+            <div class="step-card featured">
+              <div class="step-badge">02</div>
+              <div class="step-illustration">☕</div>
+              <h3>Brew</h3>
+              <p>Dip one <strong>VitaFit Kadha pouch</strong> directly into your mug of hot water.</p>
+            </div>
+
+            <div class="step-card">
+              <div class="step-badge">03</div>
+              <div class="step-illustration">✨</div>
+              <h3>Enjoy</h3>
+              <p>Wait approximately <strong>2–3 minutes</strong>, remove the pouch, and sip warmth.</p>
+            </div>
+          </div>
+
+          <!-- Interactive Brew Timer Demo -->
+          <div class="interactive-timer-card">
+            <div class="timer-info">
+              <h4>Try the Interactive Brew Timer</h4>
+              <p>See how quick 3 minutes feel!</p>
+            </div>
+            <div class="timer-controls-row">
+              <div class="timer-clock" id="brew-clock">02:30</div>
+              <div class="timer-btn-group">
+                <button class="btn btn-emerald btn-sm" id="btn-start-brew">Start Brew Timer</button>
+                <button class="btn btn-outline-dark btn-sm" id="btn-reset-brew">Reset</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: INGREDIENTS -->
+      <section id="ingredients" class="section ingredients-section">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">PURE BOTANICAL BLEND</span>
+            <h2 class="section-title">Inspired by India's Traditional Spice & Herb Wisdom</h2>
+            <p class="section-sub">
+              Every VitaFit pouch combines 8 carefully selected herbs and spices known for their traditional comforting properties.
+            </p>
+          </div>
+
+          <!-- Spices Banner Image -->
+          <div class="ingredients-banner-box">
+            <img src="/assets/vitafit_spices.jpg" alt="8 Traditional Indian Spices & Herbs" class="spices-banner-img" />
+            <div class="banner-tag-overlay">8 Heritage Ingredients • Zero Added Sugar</div>
+          </div>
+
+          <!-- 8 Strict Ingredient Cards -->
+          <div class="ingredients-grid">
+            <div class="ingredient-card">
+              <div class="ing-icon">🫚</div>
+              <div class="ing-titles">
+                <h3>Black Cardamom</h3>
+                <span class="ing-hindi">Badi Elaichi</span>
+              </div>
+              <p class="ing-desc">Known traditionally for its deep smoky aroma and comforting digestive warmth.</p>
+            </div>
+
+            <div class="ingredient-card">
+              <div class="ing-icon">🪵</div>
+              <div class="ing-titles">
+                <h3>Cinnamon</h3>
+                <span class="ing-hindi">Dalchini</span>
+              </div>
+              <p class="ing-desc">Celebrated for its sweet aromatic notes and comforting traditional properties.</p>
+            </div>
+
+            <div class="ingredient-card">
+              <div class="ing-icon">🥔</div>
+              <div class="ing-titles">
+                <h3>Dry Ginger</h3>
+                <span class="ing-hindi">Sonth</span>
+              </div>
+              <p class="ing-desc">A staple ingredient in Indian homes, traditionally valued for throat warmth.</p>
+            </div>
+
+            <div class="ingredient-card">
+              <div class="ing-icon">🌱</div>
+              <div class="ing-titles">
+                <h3>Cloves</h3>
+                <span class="ing-hindi">Laung</span>
+              </div>
+              <p class="ing-desc">Rich in essential aromatic oils, traditionally used for seasonal comfort.</p>
+            </div>
+
+            <div class="ingredient-card">
+              <div class="ing-icon">🖤</div>
+              <div class="ing-titles">
+                <h3>Black Pepper</h3>
+                <span class="ing-hindi">Kali Mirch</span>
+              </div>
+              <p class="ing-desc">Adds a gentle kick of spice that enhances the infusion's natural warmth.</p>
+            </div>
+
+            <div class="ingredient-card">
+              <div class="ing-icon">🍃</div>
+              <div class="ing-titles">
+                <h3>Tulsi</h3>
+                <span class="ing-hindi">Holy Basil</span>
+              </div>
+              <p class="ing-desc">Revered in Indian heritage for its soothing herbal aroma and wellness balance.</p>
+            </div>
+
+            <div class="ingredient-card">
+              <div class="ing-icon">🌿</div>
+              <div class="ing-titles">
+                <h3>Carom Seeds</h3>
+                <span class="ing-hindi">Ajwain</span>
+              </div>
+              <p class="ing-desc">Familiar in traditional kitchens for supporting light digestive comfort.</p>
+            </div>
+
+            <div class="ingredient-card">
+              <div class="ing-icon">🌾</div>
+              <div class="ing-titles">
+                <h3>Fennel Seeds</h3>
+                <span class="ing-hindi">Saunf</span>
+              </div>
+              <p class="ing-desc">Imparts a subtle sweet cooling finish to round out the robust spice profile.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: WHY VITAFIT? -->
+      <section id="why-vitafit" class="section why-section bg-forest">
+        <div class="container">
+          <div class="section-header text-center light-text">
+            <span class="section-tag gold">OUR CORE ADVANTAGE</span>
+            <h2 class="section-title">Why VitaFit Instant Kadha?</h2>
+            <p class="section-sub">Combining authentic Indian tradition with modern day convenience.</p>
+          </div>
+
+          <div class="why-grid">
+            <div class="why-card">
+              <div class="why-icon">🏺</div>
+              <h3>Traditional</h3>
+              <p>Inspired by the familiar Indian Kadha recipe passed down through generations.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon">⏱️</div>
+              <h3>Convenient</h3>
+              <p>No measuring multiple ingredients or boiling a full decoction on the stove.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon">🍵</div>
+              <h3>Ready-to-Brew</h3>
+              <p>Simply dip the pouch into hot water — quick, clean, and zero strain residue.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-icon">⚡</div>
+              <h3>Made for Today</h3>
+              <p>Designed around busy modern lifestyles, desk workers, students, and travelers.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: PRODUCT EXPERIENCE -->
+      <section class="section experience-section">
+        <div class="container">
+          <div class="experience-card glass-card text-center">
+            <span class="section-tag">TRANSFORMATION</span>
+            <h2 class="section-title">From Kitchen Preparation to One Simple Brew.</h2>
+            <p class="section-sub">
+              We took the hassle of boiling 8 ingredients in a pan and distilled it into a single, elegant dip pouch.
+            </p>
+
+            <div class="transformation-steps">
+              <div class="t-step">
+                <div class="t-circle">🏺</div>
+                <span>Traditional Herbs</span>
+              </div>
+              <div class="t-arrow">➔</div>
+              <div class="t-step">
+                <div class="t-circle">📦</div>
+                <span>VitaFit Pouch</span>
+              </div>
+              <div class="t-arrow">➔</div>
+              <div class="t-step">
+                <div class="t-circle">💧</div>
+                <span>150ml Hot Water</span>
+              </div>
+              <div class="t-arrow">➔</div>
+              <div class="t-step">
+                <div class="t-circle">✨</div>
+                <span>Steaming Kadha</span>
+              </div>
+            </div>
+
+            <button class="btn btn-gold btn-lg margin-top-md" id="btn-exp-cta">Experience the VitaFit Way</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 8: CUSTOMER SEGMENTS -->
+      <section class="section segments-section bg-cream">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">TARGET HYPOTHESES</span>
+            <h2 class="section-title">Designed for people who value tradition — but live busy lives.</h2>
+            <p class="section-sub">We are validating our product with diverse customer segments across India.</p>
+          </div>
+
+          <div class="segments-grid">
+            <div class="segment-card">
+              <div class="segment-icon">🎓</div>
+              <h3>Students</h3>
+              <p>Hostel dwellers & late-night study routines needing quick herbal warmth without a kitchen.</p>
+            </div>
+            <div class="segment-card">
+              <div class="segment-icon">💻</div>
+              <h3>Working Professionals</h3>
+              <p>Desk-bound corporate workers seeking a soothing caffeine-free afternoon break.</p>
+            </div>
+            <div class="segment-card">
+              <div class="segment-icon">🏡</div>
+              <h3>Busy Households</h3>
+              <p>Families looking for quick, mess-free traditional beverages for everyone.</p>
+            </div>
+            <div class="segment-card">
+              <div class="segment-icon">✈️</div>
+              <h3>Travelers & Commuters</h3>
+              <p>Compact dip pouches easy to carry in backpacks, handbags, or flight luggage.</p>
+            </div>
+            <div class="segment-card full-width-card">
+              <div class="segment-icon">🧘‍♂️</div>
+              <h3>Wellness-Conscious Consumers</h3>
+              <p>Mindful individuals who appreciate traditional Indian botanical heritage without artificial additives.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 9: BUSINESS / STARTUP STORY -->
+      <section id="story" class="section story-section">
+        <div class="container">
+          <div class="story-box glass-card">
+            <div class="section-header">
+              <span class="section-tag">OUR ENTREPRENEURIAL JOURNEY</span>
+              <h2 class="section-title">Built by Students. Tested in the Real World.</h2>
+            </div>
+            <p class="story-text">
+              VitaFit was established in <strong>2023 as a student-founded venture</strong>. The product has already gone through real-world product development, production, packaging, marketing, and local selling. We are now continuing VitaFit with a stronger focus on customer validation, product improvement, and scalable growth.
+            </p>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="year">2023</span>
+                  <h4>Idea Conception</h4>
+                  <p>Recognizing the gap between traditional Kadha recipes and modern busy lifestyles.</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="year">Phase 2</span>
+                  <h4>Product Development</h4>
+                  <p>Formulating the 8-spice blend ratio for optimal taste and aroma in a dip pouch format.</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="year">Phase 3</span>
+                  <h4>Production & Packaging</h4>
+                  <p>Designing initial pouch packaging and sourcing quality spice blends.</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="year">Phase 4</span>
+                  <h4>Local Selling & Feedback</h4>
+                  <p>Testing in local campus pop-ups, events, and community selling to gather direct feedback.</p>
+                </div>
+              </div>
+
+              <div class="timeline-item active-phase">
+                <div class="timeline-dot gold"></div>
+                <div class="timeline-content">
+                  <span class="year gold">Current</span>
+                  <h4>VitaFit 2.0 (Eureka! 2026 Focus)</h4>
+                  <p>Refining packaging, customer validation, and building scalable D2C roadmap.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 10: COMPETITION -->
+      <section class="section competition-section bg-cream">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">MARKET LANDSCAPE</span>
+            <h2 class="section-title">How VitaFit Fits into the Beverage Landscape</h2>
+            <p class="section-sub">VitaFit is positioned as a convenient ready-to-brew alternative for traditional Kadha lovers.</p>
+          </div>
+
+          <div class="table-responsive">
+            <table class="comp-table">
+              <thead>
+                <tr>
+                  <th>Comparison Factor</th>
+                  <th>Homemade Kadha</th>
+                  <th>Herbal Green Tea</th>
+                  <th>Instant Spice Powders</th>
+                  <th class="highlight-col">VitaFit Kadha Pouch</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Preparation Convenience</strong></td>
+                  <td>❌ Low (Boiling/Cleaning)</td>
+                  <td>✅ High (Tea bag)</td>
+                  <td>⚠️ Medium (Stirring needed)</td>
+                  <td class="highlight-col"><strong>✅ High (Dip & Brew)</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Traditional Kadha Taste</strong></td>
+                  <td>✅ Authentic</td>
+                  <td>❌ Different profile</td>
+                  <td>⚠️ Soluble taste</td>
+                  <td class="highlight-col"><strong>✅ Authentic Spice Infusion</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Portability</strong></td>
+                  <td>❌ Hard to carry</td>
+                  <td>✅ Convenient</td>
+                  <td>⚠️ Sachet required</td>
+                  <td class="highlight-col"><strong>✅ Individual Eco Pouch</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Ingredient Residue</strong></td>
+                  <td>❌ Messy strain residue</td>
+                  <td>✅ Clean filter</td>
+                  <td>❌ Powder sediment at bottom</td>
+                  <td class="highlight-col"><strong>✅ Mess-Free Sealed Pouch</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Ease of Brewing</strong></td>
+                  <td>❌ 15–20 Mins</td>
+                  <td>✅ 2 Mins</td>
+                  <td>⚠️ Hot water mix</td>
+                  <td class="highlight-col"><strong>✅ 2–3 Mins Dip Brew</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 11: USP -->
+      <section class="section usp-section">
+        <div class="container">
+          <div class="usp-card">
+            <div class="usp-badge">OUR WORKING USP</div>
+            <h2 class="usp-text">
+              “A convenient ready-to-brew Kadha pouch that brings a traditional Indian herbal preparation into a modern, easy-to-use format.”
+            </h2>
+            <div class="usp-leaves">🌿 🍂 🌿</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 12: BRAND VALUES -->
+      <section class="section values-section">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">OUR GUIDING PILLARS</span>
+            <h2 class="section-title">VitaFit Brand Values</h2>
+          </div>
+
+          <div class="values-grid">
+            <div class="value-card">
+              <div class="val-num">01</div>
+              <h3>Tradition</h3>
+              <p>Respecting India's familiar herbal traditions and time-tested household recipes.</p>
+            </div>
+            <div class="value-card">
+              <div class="val-num">02</div>
+              <h3>Convenience</h3>
+              <p>Making preparation effortless and accessible for modern, busy lifestyles.</p>
+            </div>
+            <div class="value-card">
+              <div class="val-num">03</div>
+              <h3>Responsible Innovation</h3>
+              <p>Improving the product continuously through real customer feedback, validation, and transparent communication.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 13: FUTURE VISION / ROADMAP -->
+      <section id="roadmap" class="section roadmap-section bg-cream">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">GROWTH ROADMAP</span>
+            <h2 class="section-title">From Local Validation to a Scalable Wellness Brand</h2>
+            <p class="section-sub">Our planned growth phases for building VitaFit sustainably.</p>
+          </div>
+
+          <div class="roadmap-flex">
+            <div class="road-node">
+              <span class="node-step">Phase 1</span>
+              <h4>Local Validation</h4>
+              <p>Gathering feedback from campus & local consumers.</p>
+            </div>
+            <div class="road-arrow">➔</div>
+            <div class="road-node">
+              <span class="node-step">Phase 2</span>
+              <h4>Product Improvement</h4>
+              <p>Refining pouch material and blend consistency.</p>
+            </div>
+            <div class="road-arrow">➔</div>
+            <div class="road-node">
+              <span class="node-step">Phase 3</span>
+              <h4>Repeat Customers</h4>
+              <p>Building early cohort subscription hypotheses.</p>
+            </div>
+            <div class="road-arrow">➔</div>
+            <div class="road-node">
+              <span class="node-step">Phase 4</span>
+              <h4>Local Retail & D2C</h4>
+              <p>Launching online storefront and select outlets.</p>
+            </div>
+            <div class="road-arrow">➔</div>
+            <div class="road-node">
+              <span class="node-step">Phase 5</span>
+              <h4>Regional Distribution</h4>
+              <p>Expanding across wellness channels.</p>
+            </div>
+          </div>
+          <p class="roadmap-note text-center">* Note: These represent target growth phases currently being validated in early stage development.</p>
+        </div>
+      </section>
+
+      <!-- SECTION 14: CALL TO ACTION -->
+      <section id="contact" class="section cta-section bg-forest light-text">
+        <div class="container text-center">
+          <span class="section-tag gold">START YOUR BREW</span>
+          <h2 class="section-title text-white">Tradition, Brewed for Today.</h2>
+          <p class="section-sub max-w-600">
+            Discover a simpler way to enjoy the familiar Kadha experience — anytime, anywhere.
+          </p>
+          <div class="cta-btn-group">
+            <button class="btn btn-gold btn-lg" id="btn-try-cta">Try VitaFit</button>
+            <button class="btn btn-outline-light btn-lg" id="btn-join-cta">Join the Journey</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo footer-logo">
+            <div class="logo-leaf">🌿</div>
+            <span class="logo-title">Vita<span class="gold-accent">Fit</span></span>
+          </div>
+          <p class="footer-tagline">“In Every Sip!”</p>
+          <p class="footer-desc">
+            Wellness rooted in tradition, designed for today. A student-founded Indian venture established in 2023.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#ingredients">8 Ingredients</a></li>
+            <li><a href="#why-vitafit">Why VitaFit</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>E-Cell IIT Bombay</h4>
+          <p class="footer-context">
+            Created for presentation at <strong>Eureka! 2026</strong>, Asia's largest business model competition by E-Cell IIT Bombay.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center">
+        <div class="container">
+          <p class="disclaimer-text">
+            <strong>Disclaimer:</strong> VitaFit Instant Herbal Kadha is a traditional herbal infusion pouch inspired by traditional Indian household wellness practices. It is not intended to diagnose, treat, cure, or prevent any medical condition or disease.
+          </p>
+          <p class="copy-text">© 2023–2026 VitaFit Wellness Startup. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Interactive Modal: Sample / Pre-Order Request -->
+    <div class="modal-overlay" id="modal-sample">
       <div class="modal-card">
         <div class="modal-header">
-          <h3>Log New Workout</h3>
-          <button class="modal-close" data-close="modal-log-workout">&times;</button>
+          <h3>Request VitaFit Sample / Join Early Access</h3>
+          <button class="modal-close" id="modal-sample-close">&times;</button>
         </div>
-        <form id="form-log-workout">
+        <form id="form-sample">
           <div class="form-group">
-            <label>Workout Title</label>
-            <input type="text" id="w-title" placeholder="e.g. Upper Body Hypertrophy" required />
+            <label>Full Name</label>
+            <input type="text" placeholder="e.g. Ashish Swami" required />
           </div>
           <div class="form-group">
-            <label>Category</label>
-            <select id="w-category">
-              <option value="Strength">Strength Training</option>
-              <option value="Cardio">Cardio / Running</option>
-              <option value="HIIT">HIIT Workout</option>
-              <option value="Flexibility">Yoga / Stretch</option>
+            <label>Email Address</label>
+            <input type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label>I am a...</label>
+            <select>
+              <option value="student">Student / Campus Member</option>
+              <option value="professional">Working Professional</option>
+              <option value="evaluator">Eureka! Judge / Mentor</option>
+              <option value="retailer">Retail / Partner Inquiry</option>
             </select>
           </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label>Duration (mins)</label>
-              <input type="number" id="w-duration" placeholder="45" required />
-            </div>
-            <div class="form-group">
-              <label>Calories Burned (kcal)</label>
-              <input type="number" id="w-calories" placeholder="380" required />
-            </div>
+          <div class="form-group">
+            <label>City / Location</label>
+            <input type="text" placeholder="e.g. Mumbai / Pune" required />
           </div>
-          <button type="submit" class="btn btn-primary full-width">Save Workout</button>
+          <button type="submit" class="btn btn-gold full-width margin-top-sm">Submit Request</button>
         </form>
       </div>
     </div>
 
-    <!-- Modal: Add Food Meal -->
-    <div class="modal-overlay" id="modal-log-meal">
-      <div class="modal-card">
-        <div class="modal-header">
-          <h3>Add Food to Journal</h3>
-          <button class="modal-close" data-close="modal-log-meal">&times;</button>
-        </div>
-        <form id="form-log-meal">
-          <div class="form-group">
-            <label>Meal Type</label>
-            <select id="m-type">
-              <option value="Breakfast">Breakfast</option>
-              <option value="Lunch">Lunch</option>
-              <option value="Dinner">Dinner</option>
-              <option value="Snack">Snack</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label>Food Item Name</label>
-            <input type="text" id="m-name" placeholder="e.g. Grilled Chicken Breast & Brown Rice" required />
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label>Calories (kcal)</label>
-              <input type="number" id="m-calories" placeholder="450" required />
-            </div>
-            <div class="form-group">
-              <label>Protein (g)</label>
-              <input type="number" id="m-protein" placeholder="42" required />
-            </div>
-          </div>
-          <button type="submit" class="btn btn-primary full-width">Add to Journal</button>
-        </form>
-      </div>
-    </div>
-
-    <!-- Toast Notification Container -->
+    <!-- Toast Notification -->
     <div id="toast-container" class="toast-container"></div>
 
     <script type="module" src="/src/main.js"></script>
